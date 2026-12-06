@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://modernhouse-referral.vercel.app/sitemap.xml
